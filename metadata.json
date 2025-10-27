@@ -1,0 +1,5 @@
+{
+  "name": "23GOT3",
+  "description": "An analytical dashboard for visualizing and querying public works financial data, featuring an AI-powered assistant for natural language inquiries. The application is designed with a right-to-left interface for Arabic users.",
+  "requestFramePermissions": []
+}
